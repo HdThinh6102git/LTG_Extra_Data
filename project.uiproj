@@ -1,0 +1,6 @@
+{
+  "Name": "LTG_Extra_Data",
+  "ProjectType": "Process",
+  "Description": "LTG_Extra_Data",
+  "MainFile": "LTG_NEW_LTR.xaml"
+}

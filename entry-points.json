@@ -1,0 +1,10 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "LTG_NEW_LTR.xaml",
+      "uniqueId": "0bc268ca-8650-412e-af3a-76ad6cfc57a2",
+      "type": "process"
+    }
+  ]
+}
